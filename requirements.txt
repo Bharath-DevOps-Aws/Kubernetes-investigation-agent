@@ -1,0 +1,5 @@
+# Python dependencies for the investigator.
+# The generated core was described as dependency-free (standard library only).
+# Add optional packages here only if your code imports them, for example:
+#   google-genai        # if you add the Gemini analysis step
+# Tip: after testing, check what you actually use with:  pip freeze

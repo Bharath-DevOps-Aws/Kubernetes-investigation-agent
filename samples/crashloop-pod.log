@@ -1,0 +1,17 @@
+# SYNTHETIC SAMPLE - written for demonstration, not taken from a real cluster.
+2026-12-12T09:14:02Z Normal  Scheduled  pod/orders-api-7d9f8c6b5-x2k4p  Successfully assigned shop/orders-api-7d9f8c6b5-x2k4p to node-2
+2026-12-12T09:14:03Z Normal  Pulled     pod/orders-api-7d9f8c6b5-x2k4p  Container image "registry.example.com/orders-api:1.4.2" already present on machine
+2026-12-12T09:14:03Z Normal  Created    pod/orders-api-7d9f8c6b5-x2k4p  Created container orders-api
+2026-12-12T09:14:04Z Normal  Started    pod/orders-api-7d9f8c6b5-x2k4p  Started container orders-api
+2026-12-12T09:14:05Z INFO  orders-api starting, version 1.4.2
+2026-12-12T09:14:05Z INFO  connecting to database host=orders-db port=5432
+2026-12-12T09:14:08Z ERROR could not connect to database: dial tcp 10.96.14.22:5432: connect: connection refused
+2026-12-12T09:14:08Z FATAL exiting with status 1
+2026-12-12T09:14:09Z Warning BackOff   pod/orders-api-7d9f8c6b5-x2k4p  Back-off restarting failed container orders-api in pod orders-api-7d9f8c6b5-x2k4p
+2026-12-12T09:14:25Z Normal  Pulled     pod/orders-api-7d9f8c6b5-x2k4p  Container image "registry.example.com/orders-api:1.4.2" already present on machine
+2026-12-12T09:14:26Z INFO  orders-api starting, version 1.4.2
+2026-12-12T09:14:26Z INFO  connecting to database host=orders-db port=5432
+2026-12-12T09:14:29Z ERROR could not connect to database: dial tcp 10.96.14.22:5432: connect: connection refused
+2026-12-12T09:14:29Z FATAL exiting with status 1
+2026-12-12T09:14:30Z Warning BackOff   pod/orders-api-7d9f8c6b5-x2k4p  Back-off restarting failed container orders-api in pod orders-api-7d9f8c6b5-x2k4p
+2026-12-12T09:15:10Z Warning Unhealthy pod/orders-db-0  Readiness probe failed: pg_isready: no response
