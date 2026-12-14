@@ -31,7 +31,8 @@ An AI-powered assistant for installing, investigating and troubleshooting Kubern
     ├── 02-antigravity-cli-windows.md
     ├── 03-agents-cli-skills.md
     ├── 04-security-notes.md
-    └── 05-troubleshooting-log.md
+    ├── 05-troubleshooting-log.md
+    └── 06-demo-crashloopbackoff.md
 ```
 
 ## Getting started
@@ -49,8 +50,14 @@ python -m k8s_investigator.agent samples\crashloop-pod.log
 
 ## Example
 
-Input: [samples/crashloop-pod.log](samples/crashloop-pod.log) (synthetic data)
-Output: [samples/crashloop-pod-analysis.md](samples/crashloop-pod-analysis.md)
+The agent investigated a pod stuck in **CrashLoopBackOff** in a local kind cluster and reported the root cause with evidence:
+
+> The container `api` in pod `crashing-app` exits with code 1 within a second of starting because it cannot
+> connect to its database `orders-db:5432` (`connection refused`). Kubernetes is backing off between restarts.
+> Suggested fixes: deploy the `orders-db` service, or correct the connection address.
+
+- Step-by-step walkthrough: [docs/06-demo-crashloopbackoff.md](docs/06-demo-crashloopbackoff.md)
+- Full analysis with supporting evidence: [samples/crashloop-pod-analysis.md](samples/crashloop-pod-analysis.md)
 
 ## What I learned
 
